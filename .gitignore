@@ -1,0 +1,11 @@
+# Môi trường ảo và file tạm
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dữ liệu: không đẩy lên (tải EmoDB 2.0 từ Zenodo)
+data/
+*.npz
+
+# File build của PlatformIO
+.pio/
